@@ -157,4 +157,4 @@ Thanks for visiting my GitHub profile! Feel free to explore my repositories and 
 
 ⭐ If you find my projects useful, don't forget to give them a star!
 
-**My suggestion:** Use this section at the bottom of your README under `## About Me`. It presents your actual professional background while showing recruiters your transition towards Azure Data Engineering.
+
